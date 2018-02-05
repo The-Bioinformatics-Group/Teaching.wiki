@@ -2,12 +2,11 @@
 You will in this exercise practice your newly acquired skills in phylogenetic inference and "tree thinking", by analysing the evolutionary history of a gene family. One part of the exercise is also to collect the data necessary for running the analysis (in the form of homologous protein sequences from different species) as well as interpreting the result (you first have to draw a species tree for the taxa included in the analysis).
 
 ## Suggestions for gene families to analyse in this exercise
-Toc75
-Toc34
-Tic20
-POR A
-Alb3
-... or your own favorite gene family.
+* Toc75
+* Toc34
+* Tic20
+* Alb3
+* ... or your own favorite gene family.
 
 # Instructions
 * Select one of the gene families from the list above for your analysis.
