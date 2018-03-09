@@ -11,7 +11,7 @@ You will in this exercise practice your newly acquired skills in phylogenetic in
 # Instructions
 1. Select one of the gene families from the list above for your analysis.
 2. Download an amino acid reference sequence from the species Arabidopsis thaliana at the NCBI site and save it in a text file using your favorit text editor (Hint: use e.g the search string "Arabidopsis thaliana[orgn] Tic22").
-3. Download the file [Viridiplantae.pdf](https://github.com/The-Bioinformatics-Group/Teaching/blob/master/phylogenomics/Viridiplantae.pdf) and look up the phylogenetic position of the species in the list below. Draw a "species tree" for these species and save for later. The first five species will represent your in-group, and the last one will represent your out-group. You will compare the topology of the gene tree generated in this exercise to the topology of this species tree in order to identify speciation events and gene duplications.
+3. Download the file [Viridiplantae.pdf](https://github.com/The-Bioinformatics-Group/Teaching/blob/master/phylogenomics/Viridiplantae.pdf) and look up the phylogenetic position of the species in the list below. Draw a "species tree" for these species on a piece of paper and save for later. The first five species will represent your in-group, and the last one will represent your out-group. You will compare the topology of the gene tree generated in this exercise to the topology of this species tree in order to identify speciation events and gene duplications.
 
 * Arabidopsis thaliana
 * Medicago truncatula
