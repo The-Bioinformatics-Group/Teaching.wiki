@@ -20,7 +20,7 @@ You will in this exercise practice your newly acquired skills in phylogenetic in
 * Physcomitrella patens
 * Volvox carteri
 
-4. Navigate your web browser to www.phytozome.net/.
+4. Navigate your web browser to [www.phytozome.net](https://phytozome.jgi.doe.gov/pz/portal.html#!search?show=BLAST).
 Click on the species tree in order to access their respective BLAST databases. Select "Target type: Proteome" and then make a BLASTp search for homologous sequences using your Arabidopsis thaliana reference sequence. Save the sequences you want to include in the analysis in the same file as you saved the reference sequence (Hint: at this stage it is better to save too many, rather than too few sequences). You can access the sequences by clicking the "Gene view" button, selecting the "Sequences" tab and then "Peptide sequence"
 5. Upload your sequences to the [Mafft alignment server](http://mafft.cbrc.jp/alignment/server/) and align them (Alternatively you can use a local installation of your favorite alignment program). Look for sequences in the alignment that are poorly aligned to the rest, and exclude them if you suspect that they are not homologous to your reference sequence. Keep aligning/analysing/excluding sequences until you are happy with the alignment. Save the resulting sequences to your computer.
 6. Once again redirect your web browser to a new web site. This time to [www.phylogeny.fr/](http://www.phylogeny.fr/). Select their "One Click" function and upload your data and run the analysis using the default settings.
