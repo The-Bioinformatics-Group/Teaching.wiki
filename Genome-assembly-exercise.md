@@ -3,7 +3,7 @@ During the lecture we have discussed the difference between short- and long-read
 
 # Preparations
 * Read all instructions carefully before you start the exercise. 
-* Make sure you have an account on the computer cluster [Albiorix](http://albiorix.bioenv.gu.se/). Usernames and passwords will be passed out before we begin. In the examples below I use the username `studentX` but you should use the one that has been assigned to you.
+* Make sure you have an account on the computer cluster [Albiorix](http://albiorix.bioenv.gu.se/). Usernames and passwords will be passed out before we begin. In the examples below I use the username `studentX` but you should use the one that has been assigned to you, so please make sure you **update all commands with the correct username**.
 * Run the exercise in two terminal tabs, one where you logg into Albiorix and one for accessing the files on your local computer. 
 * Install the program [Bandage](https://rrwick.github.io/Bandage/) on your local computer. 
 
