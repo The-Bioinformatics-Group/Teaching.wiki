@@ -1,10 +1,10 @@
 # Introduction
-During the lecture we have discussed the differences between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this practical exercise you will work with the assembly of a bacterial genome and explore the effect of different k-mer sizes on the assembly result. 
+During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this practical exercise you will work with the assembly of a bacterial genome and explore the effect of different k-mer sizes on the assembly result. 
 
 # Preparations
 * Read all instructions carefully before you start the exercise. 
 * Make sure you have an account on the computer cluster [Albiorix](http://albiorix.bioenv.gu.se/). Usernames and passwords will be passed out before we begin. In the examples below I use the username `studentX` but you should use the one that has been assigned to you.
-* Run the exercise in two terminal tabs, one loged into Albiorix and one for accessing the files on your local computer. 
+* Run the exercise in two terminal tabs, one where you logg into Albiorix and one for accessing the files on your local computer. 
 * Install the program [Bandage](https://rrwick.github.io/Bandage/) on your local computer. 
 
 # Exercise
@@ -20,18 +20,19 @@ cd /nobackup/data18/Assembly_exercise/studentX
 ```bash
 nano runMegahit.sge
 ````
-4. Set a value for the `KMERE` and `SAMPLE` variables. The `KMERE` variable sets the kmere size used by the assembly algorithm. In this exercise we will explore the effect of the kmere size on the assembly result. The `SAMPLE` variable is used to give the result files uniq names that also reflects which kmere size was used for the analysis.
+4. Set a value for the `KMERE` and `SAMPLE` variables. The `KMERE` variable sets the k-mer size used by the assembly algorithm. In this exercise we will explore the effect of the k-mer size on the assembly result. The `SAMPLE` variable is used to give the output files uniq names that also reflects which k-mer size was used for the analysis.
 
 5. Run the analysis by submitting your script to the computer cluster queue system.
 ```bash
 qsub runMegahit.sge
 ```
 6. You can monitor the state of your analysis using the command `qstat`, and by looking at the content of the output files. Your analysis will disappears from the list once it has finished.
+
 7. After the analysis has finished you will find a new file ending with `.fastg`. Copy this file to your local computer using this command (remember to run this command from the second tab in your terminal, the one you can access your local filesystem from):
 ```bash
 rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg .
 ```
-8. Open the file in `Bandage` and look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see a one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
+8. Open the file in `Bandage` and look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
 
 ###  Things to consider when interpreting the result
 * What effect does the k-mer size have on the number of contigs produced?
