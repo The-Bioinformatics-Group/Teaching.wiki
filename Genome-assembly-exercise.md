@@ -32,7 +32,7 @@ qsub runMegahit.sge
 ```bash
 rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg .
 ```
-8. Open the file in `Bandage` and look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
+8. Open the file in `Bandage` and press `Draw Graph` to look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
 
 ###  Things to consider when interpreting the result
 * What effect does the k-mer size have on the number of contigs produced?
