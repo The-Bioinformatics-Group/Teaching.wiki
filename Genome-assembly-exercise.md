@@ -16,7 +16,7 @@ ssh studentX@albiorix.bioenv.gu.se
 ```bash
 cd /nobackup/data18/Assembly_exercise/studentX
 ```
-3. This directory contains a script that can be send to the queue system in order to run the assembly analysis. Open this file in your favorit text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
+3. This directory contains a script that can be send to the queue system in order to run the assembly analysis. Open this file in your favorite text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
 ```bash
 nano runMegahit.sge
 ````
