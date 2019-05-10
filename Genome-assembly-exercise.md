@@ -29,7 +29,7 @@ qsub runMegahit.sge
 6. You can monitor the state of your analysis using the command `qstat`, and by looking at the content of the output files. Your analysis will disappears from the list once it has finished.
 7. After the analysis has finished you will find a new file ending with `.fastg`. Copy this file to your local computer using this command (remember to run this command from the second tab in your terminal, the one you can access your local filesystem from):
 ```bash
-rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg
+rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg .
 ```
 8. Open the file in `Bandage` and look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see a one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
 
