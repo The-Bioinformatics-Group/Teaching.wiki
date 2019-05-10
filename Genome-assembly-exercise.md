@@ -26,7 +26,7 @@ nano runMegahit.sge
 ```bash
 qsub runMegahit.sge
 ```
-6. You can monitor the state of your analysis using the command `qstat`, and by looking at the content of the output files. Your analysis will disappears from the list once it has finished.
+6. You can monitor the state of your analysis using the command `qstat`, and by looking at the content of the output files. Your analysis will disappear from the list once it has finished.
 
 7. After the analysis has finished you will find a new file ending with `.fastg`. Copy this file to your local computer using this command (remember to run this command from the second tab in your terminal, the one you can access your local filesystem from):
 ```bash
