@@ -4,9 +4,7 @@ You will in this exercise practice your newly acquired skills in phylogenetic in
 ## Suggestions for gene families to analyse in this exercise
 * Toc75
 * Toc34
-* Tic20
 * Alb3
-* ... or your own favorite gene family.
 
 # Instructions
 1. Select one of the gene families from the list above for your analysis.
