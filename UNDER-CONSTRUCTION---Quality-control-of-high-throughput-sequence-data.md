@@ -1,0 +1,45 @@
+# Quality control of high-throughput sequence data
+
+## Preparing for the exercise
+
+The raw FASTQ files you'll be using in today's exercises can be found in <`PATH/TO/FILES`>.  
+We'll also need to load a few module files, so that the programs you'll be using are more easily accessible:  
+`module load FastQC/v0.11.8 Anaconda3/v2019.10 TrimGalore/v0.6.0`
+
+## Assessing the raw data
+
+1. Inspect the first few lines of your FASTQ files with `less`/`head`/`zless`.
+    * Does the format of the files look as you expect?
+
+2. Run FastQC on your FASTQ files.
+    * _Hint_ - the basic form of the command, found at `fastqc --help`, should be sufficient.
+
+3. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
+    a. Does the **per base sequence quality** look acceptable?  
+    b. Does the **per base sequence content** suggest any bias?  
+    c. Do any **adapters** need removing?  
+
+## Trimming the raw data
+
+4. Run Cutadapt based on prior observations.
+    * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
+
+The following commands may be helpful:  
+  * `-q` sets the quality threshold for base trimming.  
+  * The following commands affect only the forward (R1) reads. Use the Cutadapt help page to identify the equivalent reverse (R2) commands you need.  
+    * `-u` defines the number of bases to hard trim from the 5' end of the forward reads.  
+    * `-a` defines the sequence of the 3' adapter to remove from forward reads.  
+      * _Hint_ - FastQC's Github page has [a list of the adapter sequences that FastQC looks for](https://github.com/golharam/FastQC/blob/master/Configuration/adapter_list.txt).
+    * `-o` defines the output file names for trimmed forward reads.  
+
+## Assessing the trimmed data
+
+5. Re-run FastQC on the newly-trimmed files.
+
+6. Explore the FastQC report, and check whether the data looks good compared to the first report.
+    * _Hint_ - how many reads have been lost during quality control?
+
+## An alternative approach
+
+7. Re-run the trimming using `trim_galore`, and compare.
+    * _Hint_ - run `trim_galore --help`
