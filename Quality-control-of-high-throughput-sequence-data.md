@@ -23,7 +23,7 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
 
 `rsync -hav /db/Teaching/Assembly/Sulfitobacter/raw/*.fastq.gz .`
 
-4. Inspect the first few lines of the FASTQ files with `zless`
+4. Inspect the first few lines of the FASTQ files with `zless` (and close the file with `q` when you're done)
     * Does the format of the files look as you expect?
 
 5. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`
