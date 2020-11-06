@@ -17,7 +17,7 @@ cd /nobackup/data18/Assembly_exercise/studentX
 ```bash
 nano runMegahit.sge
 ````
-4. Set a value for the `KMERE` and `SAMPLE` variables. The `KMERE` variable sets the k-mer size used by the assembly algorithm. In this exercise we will explore the effect of the k-mer size on the assembly result. The `SAMPLE` variable is used to give the output files unique names that also reflects which k-mer size was used for the analysis.
+4. Set a value for the `KMER`, `SAMPLE`, `FILE1` and `FILE2` variables. The `KMER` variable sets the k-mer size used by the assembly algorithm. In this exercise we will explore the effect of the k-mer size on the assembly result. The `SAMPLE` variable is used to give the output files unique names that also reflects which k-mer size was used for the analysis. `FILE1` and `FILE2` are the trimmed FASTQ files you produced in the previous exercise.
 
 5. Run the analysis by submitting your script to the computer cluster queue system.
 ```bash
