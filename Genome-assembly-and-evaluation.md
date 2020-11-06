@@ -2,21 +2,19 @@
 During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this exercise you will assemble the bacterial reads you have processed and explore the effect of different k-mer sizes on the assembly result. 
 
 # Preparations
-* Read all instructions carefully before you start the exercise. 
-* Make sure you have an account on the computer cluster [Albiorix](http://albiorix.bioenv.gu.se/). Usernames and passwords will be passed out before we begin. In the examples below I use the username `studentX` but you should use the one that has been assigned to you, so please make sure you **update all commands with the correct username**.
-* Run the exercise in two terminal tabs, one where you logg into Albiorix and one for accessing the files on your local computer. 
+* Read all instructions carefully before you start the exercise.
+* In the examples below I use the username studentX but you should use the one that has been assigned to you, so please make sure you update all commands with the correct username.
+* Run the exercise in two terminal tabs, one where you log into Albiorix and one for accessing the files on your local computer. 
 * Install the program [Bandage](https://rrwick.github.io/Bandage/) on your local computer. 
 
 # Exercise
-1. Start by login in to [Albiorix](http://albiorix.bioenv.gu.se/)
-```bash
-ssh studentX@albiorix.bioenv.gu.se
+
 ```
-2. When you first log in you will be located in your home directory. However, for this exercise you should move to a different part of the filesystem.
+1. Make sure your working directory is correct.
 ```bash
 cd /nobackup/data18/Assembly_exercise/studentX
 ```
-3. This directory contains a script that can be send to the queue system in order to run the assembly analysis. Open this file in your favorite text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
+2. This directory contains a script that can be send to the queue system in order to run the assembly analysis. Open this file in your favorit text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
 ```bash
 nano runMegahit.sge
 ````
@@ -32,7 +30,10 @@ qsub runMegahit.sge
 ```bash
 rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg .
 ```
-8. Open the file in `Bandage` and press `Draw Graph` to look at the assembly graph from your analysis. We know that the data originates from a single circular chromosome so we would expect to see one circular edge in our graph. Try running the analysis again using a different k-mer size to see if you can improve the result.
+8. Open the file in `Bandage` and press `Draw Graph` to look at the assembly graph from your analysis. We know that the data originates from a bacteria with a circular chromosome so we would expect to see at least one circular edge in our graph. 
+* What does it mean if you see more then one circle in your graph.
+
+9. Try running the analysis again using a different k-mer size to see if you can improve the result.
 
 ###  Things to consider when interpreting the result
 * What effect does the k-mer size have on the number of contigs produced?
