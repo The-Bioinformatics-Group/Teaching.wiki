@@ -54,4 +54,4 @@ As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cu
 S1. Run `module load TrimGalore/v0.6.0`, then re-run the trimming using `trim_galore`, and compare.
 * _Hint_ - run `trim_galore --help`
 
-*Next: [Genome assembly and evaluation](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation)*
+**Next: [Genome assembly and evaluation](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation)**
