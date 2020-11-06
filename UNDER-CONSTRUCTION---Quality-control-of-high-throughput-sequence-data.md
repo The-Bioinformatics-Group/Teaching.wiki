@@ -45,7 +45,7 @@ The following commands may be helpful:
 
 Are you happy with how your data looks?
 * No - Try rerunning Cutadapt with some different parameters, generate some new FastQC files for the results, and see whether this looks any better.
-* Yes - Excellent! You can either continue directly to the [Assembly] section of the exercise, or try out the alternative QC approach below.
+* Yes - Excellent! You can either continue directly to [the Assembly section of the exercise](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation), or try out the alternative QC approach below.
 
 ## Optional - An alternative approach
 
@@ -53,3 +53,5 @@ As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cu
 
 S1. Run `module load TrimGalore/v0.6.0`, then re-run the trimming using `trim_galore`, and compare.
 * _Hint_ - run `trim_galore --help`
+
+*Next: [Genome assembly and evaluation](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation)*
