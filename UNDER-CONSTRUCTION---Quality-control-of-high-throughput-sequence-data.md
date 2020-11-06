@@ -19,6 +19,8 @@ We'll also need to load a few module files, so that the programs you'll be using
     b. Does the **per base sequence content** suggest any bias?  
     c. Do any **adapters** need removing?  
 
+If Firefox is slow, `rsync` the files to your local computer and view them there.
+
 4. Discuss your observations with another student or an instructor.
 
 ## Trimming the raw data
