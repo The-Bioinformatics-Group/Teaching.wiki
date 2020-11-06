@@ -1,7 +1,5 @@
 # Preparing for the exercises
 
-* The raw, compressed FASTQ files you'll be using in today's exercises can be found in  
-  `/db/Teaching/Assembly/Sulfitobacter/raw`.  
 * Make sure you have an account on the computer cluster Albiorix.  
   Usernames and passwords will be passed out before we begin.
 * Run the exercises in two terminal tabs - one where you log into Albiorix and one for accessing the files on your local computer.
@@ -20,29 +18,34 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
 
 # Assessing the raw data
 
-3. Inspect the first few lines of the FASTQ files with `zless`.
+3. The raw, compressed FASTQ files you'll be using in today's exercises can be found in `/db/Teaching/Assembly/Sulfitobacter/raw`  
+  Make a local copy of these files to work on using `rsync`:
+
+`rsync -hav /db/Teaching/Assembly/Sulfitobacter/raw/*.fastq.gz .`
+
+4. Inspect the first few lines of the FASTQ files with `zless`
     * Does the format of the files look as you expect?
 
-4. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`.
+5. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`
     * _Hint_ - the basic form of the command, found at `fastqc --help`, should be sufficient.
     * Make sure you include the option `-t $NSLOTS`, to ensure you use all of your allocated resources for the task.
-    * Once you're happy with the command, submit it to the queue with `qsub runFastQC.sge`.
+    * Once you're happy with the command, submit it to the queue with `qsub runFastQC.sge`
 
-5. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
+6. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
     a. Does the **per base sequence quality** look acceptable?  
     b. Does the **per base sequence content** suggest any bias?  
     c. Do any **adapters** need removing?  
 
 If Firefox is slow, `rsync` the files to your local computer and view them there.
 
-6. Discuss your observations with another student or an instructor.
+7. Discuss your observations with another student or an instructor.
 
 # Trimming the raw data
 
-7. Run Cutadapt based on your observations, by adding the relevant command to the file `runCutadapt.sge`.
+8. Run Cutadapt based on your observations, by adding the relevant command to the file `runCutadapt.sge`
     * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
     * Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
-    * Once you're happy with the command, submit it to the queue with `qsub runCutadapt.sge`.
+    * Once you're happy with the command, submit it to the queue with `qsub runCutadapt.sge`
 
 The following commands may be helpful:  
   * `-q` sets the quality threshold for base trimming.  
@@ -54,9 +57,9 @@ The following commands may be helpful:
 
 # Assessing the trimmed data
 
-8. Re-run FastQC on the newly-trimmed files.
+9. Re-run FastQC on the newly-trimmed files.
 
-9. Explore the FastQC report, and check whether the data looks good compared to the first report.
+10. Explore the FastQC report, and check whether the data looks good compared to the first report.
     * _Hint_ - how many reads have been lost during quality control?
 
 Are you happy with how your data looks?
@@ -67,10 +70,10 @@ Are you happy with how your data looks?
 
 As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cutadapt and FastQC. While it does have some limitations in how it allows you to interact with these programs, you may find it better to work with than Cutadapt and FastQC separately - when multiple tools are available, it's worth trying them out to see which works best for you!
 
-S1. Re-run the trimming using `trim_galore`, by adding the relevant command to the file `runTrimGalore.sge`.
+S1. Re-run the trimming using `trim_galore`, by adding the relevant command to the file `runTrimGalore.sge`
 * _Hint_ - run `trim_galore --help`
 * Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
-* Once you're happy with the command, submit it to the queue with `qsub runTrimGalore.sge`.
+* Once you're happy with the command, submit it to the queue with `qsub runTrimGalore.sge`
 * How do the results compare to running Cutadapt and FastQC separately?
 
 ## **Next: [Genome assembly and evaluation](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation)**
