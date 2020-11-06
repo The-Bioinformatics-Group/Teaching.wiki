@@ -38,7 +38,7 @@ rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/stu
 ###  Things to consider when interpreting the result
 * What effect does the k-mer size have on the number of contigs produced?
 * What effect does it have on the overall size of the assembly?
-  * _Hint_ - You can get an estimate of the assembly size by taking a look at the assembly file.
+  * _Hint_ - You can get an estimate of the assembly size by looking at the size of the assembly file.
 
 # Assembly evaluation
 
