@@ -1,5 +1,5 @@
 # Introduction
-During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this exercise you will assemble the bacterial reads you have processed and explore the effect of different k-mer sizes on the assembly result. 
+During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this exercise you will assemble the bacterial reads you have just processed and explore the effect of different k-mer sizes on the assembly result. 
 
 # Preparations
 * Read all instructions carefully before you start the exercise.
@@ -13,7 +13,7 @@ During the lecture we have discussed the difference between short- and long-read
 ```bash
 cd /nobackup/data18/Assembly_exercise/studentX
 ```
-2. This directory contains a script that can be send to the queue system in order to run the assembly analysis. Open this file in your favorit text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
+2. This directory contains the script `runMegahit.sge` that sends the assembly analysis to the queue system. Open this file in your favourite text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the file, but make sure you understand what each line of code does. Also carefully read the comments in the file. 
 ```bash
 nano runMegahit.sge
 ````
@@ -37,3 +37,5 @@ rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/stu
 ###  Things to consider when interpreting the result
 * What effect does the k-mer size have on the number of contigs produced?
 * What effect does it have on the overall size of the assembly?
+
+# Assembly evaluation
