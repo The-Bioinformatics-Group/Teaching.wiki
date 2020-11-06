@@ -47,7 +47,10 @@ rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/stu
 
 12. Submit the job to the queue.
 
-13. Once the analysis is complete, the results can be found in [PATH/TO/RESULTS].
+13. Once the analysis is complete, take a look at the output files
+    * A short summary of the results can be found in `run_${OUTDIR}/short_summary_${OUTDIR}.txt`.
 
 14. Repeat steps 11 and 12 for some more of your assemblies. How do the results compare?
     * Do the better assemblies (based on the assembly graph) give better BUSCO results?
+
+Congratulations - you now have a reference genome to do science with!
