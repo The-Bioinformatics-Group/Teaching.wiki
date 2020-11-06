@@ -1,18 +1,31 @@
 # Quality control of high-throughput sequence data
 
-## Preparing for the exercise
+## Preparing for the exercises
 
-The raw FASTQ files you'll be using in today's exercises can be found in <`PATH/TO/FILES`>.  
-We'll also need to load a few module files, so that the programs you'll be using are more easily accessible:  
+* The raw FASTQ files you'll be using in today's exercises can be found in <`PATH/TO/FILES`>.  
+* Make sure you have an account on the computer cluster Albiorix. Usernames and passwords will be passed out before we begin. In the examples below I use the username studentX but you should use the one that has been assigned to you, so please make sure you update all commands with the correct username.
+* Run the exercise in two terminal tabs, one where you log into Albiorix and one for accessing the files on your local computer.
+* We'll also need to load a few module files, so that the programs you'll be using are more easily accessible:  
 `module load FastQC/v0.11.8 Anaconda3/v2019.10`
 
 ## Assessing the raw data
+
+1. Start by login in to Albiorix
+
+`ssh -Y studentX@albiorix.bioenv.gu.se`
+
+2. When you first log in you will be located in your home directory. However, for this exercise you should move to a different part of the file system (**note** - replace `studentX` with the username you have been given).
+
+`cd /nobackup/data18/Assembly_exercise/studentX`
+
+This directory contains scripts that can be sent to the queue system in order to run the analyses in these exercises. Open the files in your favourite text editor (vim, nano,...) and look at the content. Ask a teacher for help if you need help interpreting the content of the files, but make sure you understand what each line of code does. Also carefully read the comments in the file.
 
 1. Inspect the first few lines of your FASTQ files with `less`/`head`/`zless`.
     * Does the format of the files look as you expect?
 
 2. Run FastQC on your FASTQ files.
     * _Hint_ - the basic form of the command, found at `fastqc --help`, should be sufficient.
+    * Make sure you include the option `-t $NSLOTS`, to ensure you use all of your allocated resources for the task.
 
 3. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
     a. Does the **per base sequence quality** look acceptable?  
@@ -27,6 +40,7 @@ If Firefox is slow, `rsync` the files to your local computer and view them there
 
 5. Run Cutadapt based on prior observations.
     * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
+    * Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
 
 The following commands may be helpful:  
   * `-q` sets the quality threshold for base trimming.  
@@ -53,5 +67,6 @@ As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cu
 
 S1. Run `module load TrimGalore/v0.6.0`, then re-run the trimming using `trim_galore`, and compare.
 * _Hint_ - run `trim_galore --help`
+* Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
 
 ## **Next: [Genome assembly and evaluation](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation)**
