@@ -32,10 +32,9 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
 
 5. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`
     * _Hint_ - the basic form of the command, found at `fastqc --help`, should be sufficient.
-    * Make sure you include the option `-t $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
     * Once you're happy with the command, submit it to the queue with `qsub runFastQC.sge`
 
-6. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
+6. Explore the FastQC reports (`firefox *.html`) and note your observations. For example:  
     a. Does the **per base sequence quality** look acceptable?  
     b. Does the **per base sequence content** suggest any bias?  
     c. Do any **adapters** need removing?  
