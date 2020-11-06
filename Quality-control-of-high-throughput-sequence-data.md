@@ -1,10 +1,10 @@
-# Quality control of high-throughput sequence data
-
-## Preparing for the exercises
+# Preparing for the exercises
 
 * The raw FASTQ files you'll be using in today's exercises can be found at <`PATH/TO/FILES`>.  
 * Make sure you have an account on the computer cluster Albiorix. Usernames and passwords will be passed out before we begin.
 * Run the exercises in two terminal tabs - one where you log into Albiorix and one for accessing the files on your local computer.
+* After each analysis has run, take a look at the output produced, to be sure that the process hasn't encountered any unexpected errors.
+  * Files to check include log files in the analysis result subfolders, and any files ending in `.sge.e#####` and `.sge.o#####`.
 
 1. Start by logging in to Albiorix (**note** - replace `studentX` with the username you have been given).
 
@@ -16,7 +16,7 @@
 
 For this part of the exercise, you will be using the files `runFastQC.sge` and `runCutadapt.sge`. These are templates for scripts that can be sent to the queue system in order to run FastQC and Cutadapt, once you have filled in the relevant commands.
 
-## Assessing the raw data
+# Assessing the raw data
 
 3. Inspect the first few lines of your FASTQ files with `less`/`head`/`zless`.
     * Does the format of the files look as you expect?
@@ -35,7 +35,7 @@ If Firefox is slow, `rsync` the files to your local computer and view them there
 
 6. Discuss your observations with another student or an instructor.
 
-## Trimming the raw data
+# Trimming the raw data
 
 7. Run Cutadapt based on your observations, by adding the relevant command to the file `runCutadapt.sge`.
     * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
@@ -50,7 +50,7 @@ The following commands may be helpful:
       * _Hint_ - FastQC's Github page has [a list of the adapter sequences that FastQC looks for](https://github.com/golharam/FastQC/blob/master/Configuration/adapter_list.txt).
     * `-o` defines the output file names for trimmed forward reads.  
 
-## Assessing the trimmed data
+# Assessing the trimmed data
 
 8. Re-run FastQC on the newly-trimmed files.
 
@@ -61,7 +61,7 @@ Are you happy with how your data looks?
 * No - Try rerunning Cutadapt with some different parameters, generate some new FastQC files for the results, and see whether this looks any better.
 * Yes - Excellent! You can either continue directly to [the Assembly section of the exercise](https://github.com/The-Bioinformatics-Group/Teaching/wiki/Genome-assembly-and-evaluation), or try out the alternative QC approach below.
 
-## Optional - An alternative approach
+# Optional - An alternative approach
 
 As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cutadapt and FastQC. While it does have some limitations in how it allows you to interact with these programs, you may find it better to work with than Cutadapt and FastQC separately - when multiple tools are available, it's worth trying them out to see which works best for you!
 
