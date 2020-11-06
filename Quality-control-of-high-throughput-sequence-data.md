@@ -52,11 +52,12 @@ If Firefox is slow, `rsync` the files to your local computer and view them there
 
 The following commands may be helpful:  
   * `-q` sets the quality threshold for base trimming.  
+  * `-o` and `-p` define the output file names for trimmed forward and reverse reads, respectively.  
   * The following commands affect only the forward (R1) reads. Use the Cutadapt help page to identify the equivalent reverse (R2) commands you need.  
     * `-u` defines the number of bases to hard trim from the 5' end of the forward reads.  
     * `-a` defines the sequence of the 3' adapter to remove from forward reads.  
       * _Hint_ - FastQC's Github page has [a list of the adapter sequences that FastQC looks for](https://github.com/golharam/FastQC/blob/master/Configuration/adapter_list.txt).
-    * `-o` defines the output file names for trimmed forward reads.  
+
 
 # Assessing the trimmed data
 
