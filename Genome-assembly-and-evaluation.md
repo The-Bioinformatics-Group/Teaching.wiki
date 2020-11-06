@@ -29,8 +29,9 @@ qsub runMegahit.sge
 ```bash
 rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/studentX/*.fastg .
 ```
-8. Open the file in `Bandage` and press `Draw Graph` to look at the assembly graph from your analysis. We know that the data originates from a bacteria with a circular chromosome so we would expect to see at least one circular edge in our graph. 
-* What does it mean if you see more then one circle in your graph.
+8. Open the file in `Bandage` and press `Draw Graph` to look at the assembly graph from your analysis. We know that the data originates from a bacteria with a circular chromosome so we would ideally like to see at least one circular edge in our graph. 
+* What does it mean if you see no circles in your graph?
+* What does it mean if you see more then one circle in your graph?
 
 9. Try running the analysis again using a different k-mer size to see if you can improve the result.
 
