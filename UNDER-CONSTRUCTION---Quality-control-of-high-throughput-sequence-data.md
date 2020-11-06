@@ -43,7 +43,13 @@ The following commands may be helpful:
 7. Explore the FastQC report, and check whether the data looks good compared to the first report.
     * _Hint_ - how many reads have been lost during quality control?
 
-## An alternative approach
+Are you happy with how your data looks?
+* No - Try rerunning Cutadapt with some different parameters, generate some new FastQC files for the results, and see whether this looks any better.
+* Yes - Excellent! You can either continue directly to the [Assembly] section of the exercise, or try out the alternative QC approach below.
 
-8. Re-run the trimming using `trim_galore`, and compare.
-    * _Hint_ - run `trim_galore --help`
+## Optional - An alternative approach
+
+As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cutadapt and FastQC. While it does have some limitations in how it allows you to interact with these programs, you may find it better to work with than Cutadapt and FastQC separately - when multiple tools are available, it's worth trying them out to see which works best for you!
+
+S1. Re-run the trimming using `trim_galore`, and compare.
+* _Hint_ - run `trim_galore --help`
