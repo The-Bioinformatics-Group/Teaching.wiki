@@ -1,5 +1,5 @@
 # Introduction
-During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this practical exercise you will work with the assembly of a bacterial genome and explore the effect of different k-mer sizes on the assembly result. 
+During the lecture we have discussed the difference between short- and long-read DNA/RNA sequencing approaches, and how they are applied to solve different assembly problems. In this exercise you will assemble the bacterial reads you have processed and explore the effect of different k-mer sizes on the assembly result. 
 
 # Preparations
 * Read all instructions carefully before you start the exercise. 
