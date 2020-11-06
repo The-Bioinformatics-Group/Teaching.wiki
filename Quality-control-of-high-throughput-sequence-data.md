@@ -5,6 +5,7 @@
 * Run the exercises in two terminal tabs - one where you log into Albiorix and one for accessing the files on your local computer.
 * After each analysis has run, take a look at the output produced, to be sure that the process hasn't encountered any unexpected errors.
   * Files to check include log files in the analysis result subfolders, and any files ending in `.sge.e#####` and `.sge.o#####`.
+  * To keep an eye on the progress of a log file, you can view the end of the file in real-time using `tail -f <logfile>`
 
 1. Start by logging in to Albiorix (**note** - for all exercises, replace `studentX` with the username you have been given).
 
