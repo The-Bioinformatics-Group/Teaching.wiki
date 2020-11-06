@@ -12,7 +12,7 @@
 
 `ssh -Y studentX@albiorix.bioenv.gu.se`
 
-2. When you first log in you will be located in your home directory. However, for this exercise you should move to a different part of the file system (**note** - replace `studentX` with the username you have been given).
+2. When you first log in you will be located in your home directory. However, for this exercise you should move to a different part of the file system.
 
 `cd /nobackup/data18/Assembly_exercise/studentX`
 
