@@ -39,3 +39,15 @@ rsync -hav studentX@albiorix.bioenv.gu.se:/nobackup/data18/Assembly_exercise/stu
 * What effect does it have on the overall size of the assembly?
 
 # Assembly evaluation
+
+10. In your working directory, there is a file named `runBUSCO.sge`. Open this file and look at its contents.
+    * To understand what each of the command options means, run `module load BUSCO/v3.1.0`, then `run_BUSCO.py --help` to bring up the BUSCO manual.
+
+11. Set the variables `INFILE` and `OUTDIR`, to define both the input file for the analysis, and the desired name of the results directory.
+
+12. Submit the job to the queue.
+
+13. Once the analysis is complete, the results can be found in [PATH/TO/RESULTS].
+
+14. Repeat steps 11 and 12 for some more of your assemblies. How do the results compare?
+    * Do the better assemblies (based on the assembly graph) give better BUSCO results?
