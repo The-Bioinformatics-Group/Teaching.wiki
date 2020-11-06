@@ -16,6 +16,10 @@
 
 For this part of the exercise, you will be using the files `runFastQC.sge` and `runCutadapt.sge`. These are templates for scripts that can be sent to the queue system in order to run FastQC and Cutadapt, once you have filled in the relevant commands.
 
+3. For this exercise, you will need to view the help files for some programs. For this you will need to load a few modules by running the following command:
+
+`module load FastQC/v0.11.8 Anaconda3/v2019.10 TrimGalore/v0.6.0`
+
 # Assessing the raw data
 
 3. The raw, compressed FASTQ files you'll be using in today's exercises can be found in `/db/Teaching/Assembly/Sulfitobacter/raw`  
