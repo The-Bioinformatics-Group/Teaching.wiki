@@ -1,7 +1,9 @@
 # Preparing for the exercises
 
-* The raw, compressed FASTQ files you'll be using in today's exercises can be found in `/db/Teaching/Assembly/Sulfitobacter/raw`.  
-* Make sure you have an account on the computer cluster Albiorix. Usernames and passwords will be passed out before we begin.
+* The raw, compressed FASTQ files you'll be using in today's exercises can be found in  
+  `/db/Teaching/Assembly/Sulfitobacter/raw`.  
+* Make sure you have an account on the computer cluster Albiorix.  
+  Usernames and passwords will be passed out before we begin.
 * Run the exercises in two terminal tabs - one where you log into Albiorix and one for accessing the files on your local computer.
 * After each analysis has run, take a look at the output produced, to be sure that the process hasn't encountered any unexpected errors.
   * Files to check include log files in the analysis result subfolders, and any files ending in `.sge.e#####` and `.sge.o#####`.
