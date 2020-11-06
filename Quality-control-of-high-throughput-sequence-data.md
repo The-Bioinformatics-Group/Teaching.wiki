@@ -1,6 +1,6 @@
 # Preparing for the exercises
 
-* The raw FASTQ files you'll be using in today's exercises can be found at <`PATH/TO/FILES`>.  
+* The raw, compressed FASTQ files you'll be using in today's exercises can be found in `/db/Teaching/Assembly/Sulfitobacter/raw`.  
 * Make sure you have an account on the computer cluster Albiorix. Usernames and passwords will be passed out before we begin.
 * Run the exercises in two terminal tabs - one where you log into Albiorix and one for accessing the files on your local computer.
 * After each analysis has run, take a look at the output produced, to be sure that the process hasn't encountered any unexpected errors.
@@ -18,7 +18,7 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
 
 # Assessing the raw data
 
-3. Inspect the first few lines of your FASTQ files with `less`/`head`/`zless`.
+3. Inspect the first few lines of the FASTQ files with `zless`.
     * Does the format of the files look as you expect?
 
 4. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`.
