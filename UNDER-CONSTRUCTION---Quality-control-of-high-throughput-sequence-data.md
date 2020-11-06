@@ -4,7 +4,7 @@
 
 The raw FASTQ files you'll be using in today's exercises can be found in <`PATH/TO/FILES`>.  
 We'll also need to load a few module files, so that the programs you'll be using are more easily accessible:  
-`module load FastQC/v0.11.8 Anaconda3/v2019.10 TrimGalore/v0.6.0`
+`module load FastQC/v0.11.8 Anaconda3/v2019.10`
 
 ## Assessing the raw data
 
@@ -51,5 +51,5 @@ Are you happy with how your data looks?
 
 As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cutadapt and FastQC. While it does have some limitations in how it allows you to interact with these programs, you may find it better to work with than Cutadapt and FastQC separately - when multiple tools are available, it's worth trying them out to see which works best for you!
 
-S1. Re-run the trimming using `trim_galore`, and compare.
+S1. Run `module load TrimGalore/v0.6.0`, then re-run the trimming using `trim_galore`, and compare.
 * _Hint_ - run `trim_galore --help`
