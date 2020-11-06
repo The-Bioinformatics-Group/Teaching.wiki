@@ -8,7 +8,7 @@
 * After each analysis has run, take a look at the output produced, to be sure that the process hasn't encountered any unexpected errors.
   * Files to check include log files in the analysis result subfolders, and any files ending in `.sge.e#####` and `.sge.o#####`.
 
-1. Start by logging in to Albiorix (**note** - replace `studentX` with the username you have been given).
+1. Start by logging in to Albiorix (**note** - for all exercises, replace `studentX` with the username you have been given).
 
 `ssh -Y studentX@albiorix.bioenv.gu.se`
 
