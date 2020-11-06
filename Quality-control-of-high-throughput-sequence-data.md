@@ -32,7 +32,7 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
 
 5. Run FastQC on your FASTQ files, by adding the relevant command to the file `runFastQC.sge`
     * _Hint_ - the basic form of the command, found at `fastqc --help`, should be sufficient.
-    * Make sure you include the option `-t $NSLOTS`, to ensure you use all of your allocated resources for the task.
+    * Make sure you include the option `-t $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
     * Once you're happy with the command, submit it to the queue with `qsub runFastQC.sge`
 
 6. Explore the FastQC report (`firefox *.html`) and note your observations. For example:  
@@ -48,7 +48,7 @@ If Firefox is slow, `rsync` the files to your local computer and view them there
 
 8. Run Cutadapt based on your observations, by adding the relevant command to the file `runCutadapt.sge`
     * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
-    * Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
+    * Make sure you include the option `-j $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
     * Once you're happy with the command, submit it to the queue with `qsub runCutadapt.sge`
 
 The following commands may be helpful:  
@@ -76,7 +76,7 @@ As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cu
 
 S1. Re-run the trimming using `trim_galore`, by adding the relevant command to the file `runTrimGalore.sge`
 * _Hint_ - run `trim_galore --help`
-* Make sure you include the option `-j $NSLOTS`, to ensure you use all of your allocated resources for the task.
+* Make sure you include the option `-j $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
 * Once you're happy with the command, submit it to the queue with `qsub runTrimGalore.sge`
 * How do the results compare to running Cutadapt and FastQC separately?
 
