@@ -9,7 +9,6 @@ During the lecture we have discussed the difference between short- and long-read
 
 # Exercise
 
-```
 1. Make sure your working directory is correct.
 ```bash
 cd /nobackup/data18/Assembly_exercise/studentX
