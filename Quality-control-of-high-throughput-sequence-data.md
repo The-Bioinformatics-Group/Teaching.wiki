@@ -15,9 +15,9 @@
 
 `cd /nobackup/data18/Assembly_exercise/studentX`
 
-For this part of the exercise, you will be using the files `runFastQC.sge` and `runCutadapt.sge`. These are templates for scripts that can be sent to the queue system in order to run FastQC and Cutadapt, once you have filled in the relevant commands.
+For this part of the exercise, you will be using the files `runFastQC.sge` and `runCutadapt.sge`. These are templates for scripts that can be sent to the queue system in order to run FastQC and Cutadapt, once you have filled in the relevant commands or variables.
 
-3. For this exercise, you will need to view the help files for some programs. For this you will need to load a few modules by running the following command:
+3. For this exercise, you will need to view the help files for some programs, so first you'll have to load a few modules by running the following command:
 
 `module load FastQC/v0.11.8 Anaconda3/v2019.10 TrimGalore/v0.6.0`
 
@@ -39,6 +39,7 @@ For this part of the exercise, you will be using the files `runFastQC.sge` and `
     a. Does the **per base sequence quality** look acceptable?  
     b. Does the **per base sequence content** suggest any bias?  
     c. Do any **adapters** need removing?  
+    * _Hint_ - the makers of FastQC provide [information on interpreting the plots](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/).
 
 If Firefox is slow, `rsync` the files to your local computer and view them there.
 
@@ -46,26 +47,22 @@ If Firefox is slow, `rsync` the files to your local computer and view them there
 
 # Trimming the raw data
 
-8. Run Cutadapt based on your observations, by adding the relevant command to the file `runCutadapt.sge`
-    * _Hint_ - run `cutadapt --help` to see how the command should be formatted.
-    * Make sure you include the option `-j $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
-    * Once you're happy with the command, submit it to the queue with `qsub runCutadapt.sge`
+8. Run Cutadapt based on your observations, by adding the relevant variables to the file `runCutadapt.sge`  
+   There are a few variables you'll need to decide on and add to the script:
+    * `INFILE1` and `INFILE2` are the raw input files (forward and reverse reads, respectively).
+    * `OUTFILE1` and `OUTFILE2` are the names you want to give to the output files (forward and reverse reads, respectively).
+      * _Hint_ - The files will be output as compressed FASTQ files, so be sure to name them accordingly.
+    * `TRIM1` and `TRIM2` are the number of bases to be hard-trimmed from the 5' end of the forward and reverse reads, respectively.
+    * `QUALITY` is the Phred quality score threshold; bases below the given threshold will be trimmed from the 3' end of each read.
+    * You should also run `cutadapt --help` to make sure you understand the options which have already been set.
 
-The following commands may be helpful:  
-  * `-q` sets the quality threshold for base trimming.  
-  * `-o` and `-p` define the output file names for trimmed forward and reverse reads, respectively.  
-  * The following commands affect only the forward (R1) reads. Use the Cutadapt help page to identify the equivalent reverse (R2) commands you need.  
-    * `-u` defines the number of bases to hard trim from the 5' end of the forward reads.  
-    * `-a` defines the sequence of the 3' adapter to remove from forward reads.  
-      * _Hint_ - FastQC's Github page has [a list of the adapter sequences that FastQC looks for](https://github.com/golharam/FastQC/blob/master/Configuration/adapter_list.txt).
-
+Once you're happy with the command, submit it to the queue with `qsub runCutadapt.sge`  
 
 # Assessing the trimmed data
 
-9. Re-run FastQC on the newly-trimmed files.
+9. Re-run FastQC on the newly-trimmed files, by editing the previous command to target the new files.
 
 10. Explore the FastQC report, and check whether the data looks good compared to the first report.
-    * _Hint_ - how many reads have been lost during quality control?
 
 Are you happy with how your data looks?
 * No - Try rerunning Cutadapt with some different parameters, generate some new FastQC files for the results, and see whether this looks any better.
@@ -77,7 +74,6 @@ As mentioned in the lecture, Trim Galore! is a wrapper script containing both Cu
 
 S1. Re-run the trimming using `trim_galore`, by adding the relevant command to the file `runTrimGalore.sge`
 * _Hint_ - run `trim_galore --help`
-* Make sure you include the option `-j $NSLOTS` in your command, to ensure you use all of your allocated resources for the task.
 * Once you're happy with the command, submit it to the queue with `qsub runTrimGalore.sge`
 * How do the results compare to running Cutadapt and FastQC separately?
 
